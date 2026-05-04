@@ -3,10 +3,11 @@ export const navItems = [
   { to: "/overview", label: "项目概览", short: "02", desc: "研究对象与系统能力" },
   { to: "/setup", label: "数据与配置", short: "03", desc: "数据边界与实验设置" },
   { to: "/workflow", label: "技术路线", short: "04", desc: "数据、模型、回测流程" },
-  { to: "/results", label: "实验结果", short: "05", desc: "模型指标与策略比较" },
-  { to: "/gallery", label: "可视化图表", short: "06", desc: "论文主图与回测图" },
-  { to: "/files", label: "结果文件", short: "07", desc: "CSV 与运行产物" },
-  { to: "/defense", label: "答辩提要", short: "08", desc: "创新点、局限与问答" },
+  { to: "/demo", label: "预测演示", short: "05", desc: "单日预测与交易信号" },
+  { to: "/results", label: "实验结果", short: "06", desc: "模型指标与策略比较" },
+  { to: "/gallery", label: "可视化图表", short: "07", desc: "论文主图与回测图" },
+  { to: "/files", label: "结果文件", short: "08", desc: "CSV 与运行产物" },
+  { to: "/defense", label: "答辩提要", short: "09", desc: "创新点、局限与问答" },
 ];
 
 export const summaryMetrics = [

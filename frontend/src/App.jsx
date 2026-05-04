@@ -4,6 +4,7 @@ import DefensePage from "./pages/DefensePage";
 import FilesPage from "./pages/FilesPage";
 import GalleryPage from "./pages/GalleryPage";
 import HomePage from "./pages/HomePage";
+import ModelDemoPage from "./pages/ModelDemoPage";
 import OverviewPage from "./pages/OverviewPage";
 import ResearchSetupPage from "./pages/ResearchSetupPage";
 import ResultsPage from "./pages/ResultsPage";
@@ -18,6 +19,7 @@ function App() {
           <Route path="/overview" element={<OverviewPage />} />
           <Route path="/setup" element={<ResearchSetupPage />} />
           <Route path="/workflow" element={<WorkflowPage />} />
+          <Route path="/demo" element={<ModelDemoPage />} />
           <Route path="/results" element={<ResultsPage />} />
           <Route path="/defense" element={<DefensePage />} />
           <Route path="/gallery" element={<GalleryPage />} />

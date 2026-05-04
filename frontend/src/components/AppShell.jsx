@@ -10,6 +10,7 @@ import {
   LineChart,
   Map,
   Presentation,
+  Sparkles,
 } from "lucide-react";
 import { useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
@@ -20,6 +21,7 @@ const iconMap = {
   "/overview": Database,
   "/setup": FlaskConical,
   "/workflow": Map,
+  "/demo": Sparkles,
   "/results": BarChart3,
   "/gallery": Image,
   "/files": FileText,
